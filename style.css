@@ -1,0 +1,534 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.header {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 55px;
+    align-items: center;
+}
+
+.header_menu--link {
+    display: inline-block;
+    margin-left: 40px;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 36px;
+    color: #000000;
+}
+
+.header_button--let {
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 36px;
+    color: #000000;
+    box-sizing: border-box;
+    width: 220px;
+    height: 70px;
+    border: 2px solid #263238;
+    border-radius: 5px;
+}
+
+.content {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.content_info--ttile {
+    margin-top: 40px;
+    width: 386px;
+    height: 240px;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 64px;
+    line-height: 80px;
+    color: #000000;
+}
+
+.content_info--text {
+    margin-top: 40px;
+    width: 632px;
+    height: 108px;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 36px;
+    color: #8F95A5;
+}
+
+.content_info--get {
+    margin-top: 40px;
+    width: 438px;
+    height: 118px;
+    background: #263238;
+    border-radius: 15px;
+    color: #FFFFFF;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 36px;
+    line-height: 54px;
+    color: #FFFFFF;
+}
+
+.skill {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.skil_title {
+    width: 124px;
+    height: 80px;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 80px;
+    color: #000000;
+}
+
+.skil_grid {
+    display: grid;
+    grid-template-columns: 25% 25% 25%;
+    grid-template-rows: 603px;
+    justify-content: center;
+    gap: 57px;
+}
+
+.card {
+    background: #F5F5F5;
+    border: 10px;
+    padding: 44px
+}
+
+.skill_button {
+    background: #263238;
+    border-radius: 5px;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 30px;
+    color: #FFFFFF;
+    width: 218px;
+    height: 60px;
+    margin-left: 140px;
+    margin-top: 20px;
+}
+
+.card_title {
+    width: 137px;
+    height: 80px;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 30px;
+    line-height: 80px;
+    color: #263238;
+}
+
+.card_text {
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    color: #8F95A5;
+    margin-top: 20px;
+}
+
+.About {
+    display: flex;
+    justify-content: space-around;
+}
+
+.About_title {
+    margin-top: 60px;
+    width: 219px;
+    height: 80px;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 80px;
+    color: #000000;
+}
+
+.About_text {
+    margin-top: 60px;
+    width: 635px;
+    height: 240px;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 30px;
+    color: #8F95A5;
+}
+
+.Pricing {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.Pricing_grid{
+    display: grid;
+    grid-template-columns: 25% 25% 25%;
+    grid-template-rows: 603px;
+    justify-content: center;
+    gap: 197px;
+}
+
+.card_title--Pricing {
+    width: 372px;
+    height: 48px;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 30px;
+    line-height: 48px;
+    color: #263238;
+}
+
+.card_text--Pricing {
+    margin-top: 15px;
+    width: 500px;
+    height: 90px;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 30px;
+    color: #8F95A5;
+}
+
+.Pricing_title {
+    margin-top: 15px;
+    width: 169px;
+    height: 80px;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 80px;
+    color: #000000;
+}
+
+.pricing_button{
+    margin-top: 30px;
+    width: 240px;
+    height: 45px;
+    background: #EEEEEE;
+    border-radius: 5px;
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 45px;
+    color: #263238;
+}
+
+.Contact {
+    margin-top: 150px;
+}
+
+.Contact_grid {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 80px;
+    gap: 60px;
+}
+
+.Contact_title {
+    text-align: left;
+    margin-bottom: 30px;
+    width: 160px;
+}
+
+.Contact_text {
+    max-width: 750px;
+    font-family: 'Poppins';
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 30px;
+    color: #8F95A5;
+    margin-bottom: 50px;
+}
+
+.Contact_form {
+    display: flex;
+    gap: 12px;
+}
+
+.Contact_input {
+    width: 450px;
+    height: 80px;
+    border: 1px solid #8F95A5;
+    border-radius: 10px;
+    padding-left: 30px;
+    font-family: 'Poppins';
+    font-size: 16px;
+    outline: none;
+}
+
+.Contact_button {
+    width: 264px;
+    height: 80px;
+    background: #263238;
+    border: none;
+    border-radius: 10px;
+    font-family: 'Poppins';
+    font-weight: 500;
+    font-size: 20px;
+    color: #FFFFFF;
+    cursor: pointer;
+}
+
+.Footer {
+    margin-top: 130px;
+    padding: 0 80px 50px;
+}
+
+.Footer_line {
+    width: 100%;
+    height: 1px;
+    background: #C4C4C4;
+    margin-bottom: 30px;
+}
+
+.Footer_content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 50px;
+}
+
+.Footer_links {
+    font-family: 'Poppins';
+    font-size: 24px;
+    line-height: 36px;
+    color: #8F95A5;
+}
+
+.Footer {
+    margin-top: 130px;
+    padding: 0 80px 50px;
+}
+
+.Footer_line {
+    width: 100%;
+    height: 1px;
+    background: #C4C4C4;
+    margin-bottom: 30px;
+}
+
+.Footer_content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.Footer_links {
+    font-family: 'Poppins';
+    font-size: 24px;
+    line-height: 36px;
+    color: #8F95A5;
+}
+
+@media screen and (max-width: 1360px) {
+    .Pricing_grid {
+        display: grid;
+        grid-template-columns: 25% 25%;
+        grid-template-rows: 603px 603px;
+        justify-content: center;
+        gap: 197px;
+
+
+    }
+}
+
+@media screen and (max-width: 1024px) {
+    .Pricing_grid {
+        display: grid;
+        grid-template-columns: 25% 25%;
+        grid-template-rows: 603px 603px;
+        justify-content: center;
+        gap: 197px;
+
+
+    }
+
+
+
+    .about {
+        margin-top: 100px;
+
+    }
+
+    .burger {
+        display: block;
+    }
+
+    .header_menu {
+        display: none;
+    }
+
+    .header_button {
+        display: none;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .Pricing_grid {
+        display: grid;
+        grid-template-columns: 60%;
+        grid-template-rows: 603px 603px;
+        justify-content: center;
+        gap: 197px;
+
+
+    }
+
+    .about {
+        margin-top: 100px;
+
+    }
+
+    .burger {
+        display: block;
+    }
+
+    .header_menu {
+        display: none;
+    }
+
+    .header_button {
+        display: none;
+        padding: 0 50px;
+    }
+
+    .content {
+        display: flex;;
+        flex-direction: column;
+    }
+
+    .skill_grid{
+        display: grid;
+        grid-template-columns: 60%;
+        grid-template-rows: 523px 523px 523px;
+        justify-content: center;
+        gap: 57px;
+      
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .Pricing_grid {
+        display: grid;
+        grid-template-columns: 70%;
+        grid-template-rows: 603px 603px;
+        justify-content: center;
+        gap: 197px;
+
+
+    }
+
+    .about {
+        margin-top: 100px;
+
+    }
+
+    .burger {
+        display: block;
+    }
+
+    .header_menu {
+        display: none;
+    }
+
+    .header_button {
+        display: none;
+        padding: 0 50px;
+    }
+
+    .content {
+        display: flex;;
+        flex-direction: column;
+    }
+
+    .skill_grid{
+        display: grid;
+        grid-template-columns: 70%;
+        grid-template-rows: 523px 523px 523px;
+        justify-content: center;
+        gap: 57px;
+      
+    }
+}
+
+@media screen and (max-width: 360px) {
+    .Pricing_grid {
+        display: grid;
+        grid-template-columns: 75%;
+        grid-template-rows: 603px 603px;
+        padding: 10px;
+        justify-content: center;
+        gap: 197px;
+
+
+    }
+
+    .about {
+        margin-top: 100px;
+
+    }
+
+    .burger {
+        display: block;
+    }
+
+    .header_menu {
+        display: none;
+    }
+
+    .header_title{
+        margin-left: 20px;
+    }
+
+    .header_button {
+        display: none;
+        padding: 0 50px;
+    }
+
+    .content {
+        display: flex;;
+        flex-direction: column;
+    }
+
+    .skill_grid{
+        display: grid;
+        grid-template-columns: 75%;
+        grid-template-rows: 523px 523px 523px;
+        padding: 10px;
+        justify-content: center;
+        gap: 57px;
+      
+    }
+
+    .content_image{
+        display: none;
+    }
+}
